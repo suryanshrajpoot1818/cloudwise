@@ -1,0 +1,206 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-obsidian: #101010;
+  --color-charcoal: #191919;
+  --color-graphite: #242424;
+  --color-graphite-light: #2f2f2f;
+  --color-ivory: #f2eee6;
+  --color-stone: #a6a098;
+  --color-stone-dim: #736e68;
+  --color-orange: #ff5722;
+  --color-orange-soft: #ff7a50;
+  --color-amber: #ffb547;
+  --color-border-subtle: rgba(242, 238, 230, 0.09);
+  --color-border-strong: rgba(242, 238, 230, 0.16);
+
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), "Space Grotesk", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-obsidian: #101010;
+  --bg-charcoal: #191919;
+  --bg-graphite: #242424;
+  --text-ivory: #f2eee6;
+  --text-stone: #a6a098;
+  --accent-orange: #ff5722;
+  --accent-amber: #ffb547;
+  --border-subtle: rgba(242, 238, 230, 0.09);
+}
+
+html {
+  background-color: #101010;
+  color: #f2eee6;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #101010;
+  color: #f2eee6;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Precision industrial surface utilities */
+.cw-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(242, 238, 230, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(242, 238, 230, 0.035) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.cw-panel {
+  background: linear-gradient(180deg, rgba(31, 31, 31, 0.92) 0%, rgba(22, 22, 22, 0.96) 100%);
+  border: 1px solid rgba(242, 238, 230, 0.09);
+}
+
+.cw-panel-elevated {
+  background: linear-gradient(160deg, #272727 0%, #1c1c1c 100%);
+  border: 1px solid rgba(242, 238, 230, 0.13);
+  box-shadow: 0 24px 60px -28px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.cw-chrome-edge {
+  border: 1px solid rgba(242, 238, 230, 0.15);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), inset 0 -1px 0 rgba(0, 0, 0, 0.5);
+}
+
+.cw-text-metallic {
+  background: linear-gradient(180deg, #f2eee6 0%, #c8c1b6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom subtle range slider */
+input[type="range"].cw-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].cw-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  background: #2f2f2f;
+  border-radius: 2px;
+}
+
+input[type="range"].cw-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-top: -5px;
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: #ff5722;
+  border: 2px solid #f2eee6;
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].cw-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+}
+
+input[type="range"].cw-slider::-moz-range-track {
+  height: 4px;
+  background: #2f2f2f;
+  border-radius: 2px;
+}
+
+input[type="range"].cw-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: #ff5722;
+  border: 2px solid #f2eee6;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #141414;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #303030;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #474747;
+}
+
+/* 3D ecosystem pulse animations */
+@keyframes cw-pulse-flow {
+  0% {
+    stroke-dashoffset: 180;
+    opacity: 0.25;
+  }
+  40% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.25;
+  }
+}
+
+@keyframes cw-node-breathe {
+  0%, 100% {
+    transform: translateZ(0px);
+    opacity: 0.78;
+  }
+  50% {
+    transform: translateZ(10px);
+    opacity: 1;
+  }
+}
+
+@keyframes cw-orbit-slow {
+  from {
+    transform: rotateZ(0deg);
+  }
+  to {
+    transform: rotateZ(360deg);
+  }
+}
+
+.animate-cw-flow {
+  stroke-dasharray: 28 152;
+  animation: cw-pulse-flow 3.4s linear infinite;
+}
+
+.animate-cw-flow-delayed {
+  stroke-dasharray: 22 158;
+  animation: cw-pulse-flow 4.1s linear infinite;
+  animation-delay: 1.2s;
+}
+
+.animate-cw-breathe {
+  animation: cw-node-breathe 4.2s ease-in-out infinite;
+}
+
+.animate-cw-orbit {
+  animation: cw-orbit-slow 26s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-cw-flow,
+  .animate-cw-flow-delayed,
+  .animate-cw-breathe,
+  .animate-cw-orbit {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
