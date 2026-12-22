@@ -1,0 +1,591 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 960. 440.]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 6560
+>>
+stream
+0.200025 w
+0 G
+0.06 g
+0. 440. 960. -440. re
+f
+0.08 g
+0.19 G
+30. 416. m
+930. 416. l
+933.3137084989847381 416. 936. 413.3137084989847381 936. 410. c
+936. 30. l
+936. 26.6862915010152619 932.6862915010152619 24. 930. 24. c
+30. 24. l
+26.6862915010152406 24. 24. 27.3137084989847381 24. 30. c
+24. 410. l
+24. 413.3137084989847381 27.3137084989847594 416. 30. 416. c
+h
+B
+1. 0.34 0.13 rg
+24. 416. 912. -4. re
+f
+BT
+/F6 11 Tf
+12.6499999999999986 TL
+1. 0.71 0.278 rg
+48. 380. Td
+(CLOUDWISE  //  SYSTEM ARCHITECTURE DIAGRAM  \(ABES CLOUD HACKATHON 2026 - PROBLEM 2\)) Tj
+ET
+BT
+/F2 19 Tf
+21.8499999999999979 TL
+0.949 0.933 0.902 rg
+48. 352. Td
+(Serverless Zero-Cost Deployment — Author: SURYANSH RAJPOOT) Tj
+ET
+0.11 g
+0.43 0.42 0.41 RG
+1.2 w
+52. 306. m
+234. 306. l
+236.2091389993231871 306. 238. 304.2091389993231587 238. 302. c
+238. 110. l
+238. 107.7908610006768413 235.7908610006768129 106. 234. 106. c
+52. 106. l
+49.7908610006768271 106. 48. 108.2091389993231587 48. 110. c
+48. 302. l
+48. 304.2091389993231587 50.2091389993231729 306. 52. 306. c
+h
+B
+BT
+/F6 9.5 Tf
+10.9249999999999989 TL
+1. 0.71 0.278 rg
+108.8000000000000114 276. Td
+(CLIENT LAYER) Tj
+ET
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0.949 0.933 0.902 rg
+87.0699999999999932 248. Td
+(Browser / Mobile) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.651 0.627 0.596 rg
+77.8474999999999966 218. Td
+(React 19 + Tailwind CSS v4) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.651 0.627 0.596 rg
+82.2049999999999841 198. Td
+(Framer Motion + Recharts) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.651 0.627 0.596 rg
+74.2250000000000085 178. Td
+(CSS 3D Topology Ecosystem) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.651 0.627 0.596 rg
+86.5099999999999909 158. Td
+(4-Step Workload Wizard) Tj
+ET
+BT
+/F5 9 Tf
+10.3499999999999996 TL
+1. 0.541 0.396 rg
+72.8000000000000256 130. Td
+(jsPDF Client Report Export) Tj
+ET
+1. 0.34 0.13 RG
+2. w
+238. 206. m
+304. 206. l
+S
+1. 0.34 0.13 rg
+304. 212. m
+316. 206. l
+304. 200. l
+304. 212. l
+h
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0.651 0.627 0.596 rg
+246.4000000000000057 220. Td
+(HTTPS / JSON) Tj
+ET
+0.11 0.09 0.08 rg
+1. 0.34 0.13 RG
+1.2 w
+320. 322. m
+668. 322. l
+670.2091389993231587 322. 672. 320.2091389993231587 672. 318. c
+672. 94. l
+672. 91.7908610006768413 669.7908610006768413 90. 668. 90. c
+320. 90. l
+317.7908610006768413 90. 316. 92.2091389993231587 316. 94. c
+316. 318. l
+316. 320.2091389993231587 318.2091389993231587 322. 320. 322. c
+h
+B
+BT
+/F6 10 Tf
+11.5 TL
+1. 0.541 0.396 rg
+404. 296. Td
+(VERCEL HOBBY FREE TIER  \(PAAS\)) Tj
+ET
+0.14 g
+0.35 0.34 0.32 RG
+1.2 w
+340. 278. m
+482. 278. l
+484.2091389993231587 278. 486. 276.2091389993231587 486. 274. c
+486. 114. l
+486. 111.7908610006768413 483.7908610006768413 110. 482. 110. c
+340. 110. l
+337.7908610006768413 110. 336. 112.2091389993231587 336. 114. c
+336. 274. l
+336. 276.2091389993231587 338.2091389993231587 278. 340. 278. c
+h
+B
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.949 0.933 0.902 rg
+363.839999999999975 252. Td
+(Next.js Frontend) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.651 0.627 0.596 rg
+362.1700000000000159 226. Td
+(App Router SSR / CSR) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.651 0.627 0.596 rg
+367.8700000000000045 206. Td
+(/  /overview  /advisor) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.651 0.627 0.596 rg
+380.6949999999999932 188. Td
+(/results  /costs) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.651 0.627 0.596 rg
+366.3499999999999659 170. Td
+(/simulator  /scenarios) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.651 0.627 0.596 rg
+355.6624999999999659 152. Td
+(/compare  /how-we-decide) Tj
+ET
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+1. 0.71 0.278 rg
+372.75 126. Td
+(Global Edge CDN) Tj
+ET
+0.14 g
+0.35 0.34 0.32 RG
+1.2 w
+506. 278. m
+648. 278. l
+650.2091389993231587 278. 652. 276.2091389993231587 652. 274. c
+652. 114. l
+652. 111.7908610006768413 649.7908610006768413 110. 648. 110. c
+506. 110. l
+503.7908610006768413 110. 502. 112.2091389993231587 502. 114. c
+502. 274. l
+502. 276.2091389993231587 504.2091389993231587 278. 506. 278. c
+h
+B
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.949 0.933 0.902 rg
+531.8799999999999955 252. Td
+(REST API Layer) Tj
+ET
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0.651 0.627 0.596 rg
+548.9500000000000455 224. Td
+(GET /health) Tj
+ET
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0.651 0.627 0.596 rg
+531.1000000000000227 204. Td
+(POST /api/estimate) Tj
+ET
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0.651 0.627 0.596 rg
+528.5499999999999545 184. Td
+(CRUD /api/scenarios) Tj
+ET
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0.651 0.627 0.596 rg
+520.8999999999999773 164. Td
+(GET /scenarios/compare) Tj
+ET
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0.651 0.627 0.596 rg
+515.8000000000000682 144. Td
+(POST /api/parse-workload) Tj
+ET
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+1. 0.541 0.396 rg
+526. 126. Td
+(Stateless Serverless) Tj
+ET
+1. 0.71 0.28 RG
+2. w
+672. 206. m
+736. 206. l
+S
+1. 0.71 0.28 rg
+736. 212. m
+748. 206. l
+736. 200. l
+736. 212. l
+h
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0.651 0.627 0.596 rg
+681.9500000000000455 220. Td
+(SQL / HTTPS) Tj
+ET
+0.11 g
+1. 0.71 0.28 RG
+1.2 w
+752. 306. m
+908. 306. l
+910.2091389993231587 306. 912. 304.2091389993231587 912. 302. c
+912. 110. l
+912. 107.7908610006768413 909.7908610006768413 106. 908. 106. c
+752. 106. l
+749.7908610006768413 106. 748. 108.2091389993231587 748. 110. c
+748. 302. l
+748. 304.2091389993231587 750.2091389993231587 306. 752. 306. c
+h
+B
+BT
+/F6 9.5 Tf
+10.9249999999999989 TL
+1. 0.71 0.278 rg
+781.5499999999999545 276. Td
+(NEON FREE \(DBAAS\)) Tj
+ET
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0.949 0.933 0.902 rg
+789.75 248. Td
+(PostgreSQL) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.651 0.627 0.596 rg
+782.1499999999999773 218. Td
+(Drizzle ORM Schema) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.651 0.627 0.596 rg
+793.5499999999999545 198. Td
+(Table: scenarios) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.651 0.627 0.596 rg
+777.8500000000000227 178. Td
+(Shareable /scenario/[id]) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.651 0.627 0.596 rg
+778.9500000000000455 158. Td
+(Scale-to-zero Free Tier) Tj
+ET
+BT
+/F5 8 Tf
+9.1999999999999993 TL
+1. 0.71 0.278 rg
+772.3999999999999773 130. Td
+(@neondatabase/serverless) Tj
+ET
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0.451 0.431 0.408 rg
+125.5500000000003524 58. Td
+(Live URL: https://cloudwise-blond.vercel.app   |   GitHub: https://github.com/suryanshrajpoot1818/cloudwise   |   Zero-cost free tiers only) Tj
+ET
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0.451 0.431 0.408 rg
+51.6000000000010459 42. Td
+(All costs simulated via centralized ABES Cloud rate card \(src/config/cloudRates.ts\)  ·  800 simultaneous users supported via Edge CDN + stateless APIs + HTTP SQL driver) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R ]
+/Count 1
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+6 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+/F4 8 0 R
+/F5 9 0 R
+/F6 10 0 R
+/F7 11 0 R
+/F8 12 0 R
+/F9 13 0 R
+/F10 14 0 R
+/F11 15 0 R
+/F12 16 0 R
+/F13 17 0 R
+/F14 18 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+19 0 obj
+<<
+/Producer (jsPDF 3.0.4)
+/CreationDate (D:20261223000026+05'30')
+>>
+endobj
+20 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000006732 00000 n 
+0000008549 00000 n 
+0000000015 00000 n 
+0000000120 00000 n 
+0000006789 00000 n 
+0000006914 00000 n 
+0000007044 00000 n 
+0000007177 00000 n 
+0000007314 00000 n 
+0000007437 00000 n 
+0000007566 00000 n 
+0000007698 00000 n 
+0000007834 00000 n 
+0000007962 00000 n 
+0000008089 00000 n 
+0000008218 00000 n 
+0000008351 00000 n 
+0000008453 00000 n 
+0000008797 00000 n 
+0000008883 00000 n 
+trailer
+<<
+/Size 21
+/Root 20 0 R
+/Info 19 0 R
+/ID [ <2776711CFC440023C4EE1D0605B34293> <2776711CFC440023C4EE1D0605B34293> ]
+>>
+startxref
+8987
+%%EOF
