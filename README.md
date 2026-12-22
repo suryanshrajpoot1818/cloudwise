@@ -8,7 +8,8 @@ Cloud cost advisor and 24-hour elasticity simulator comparing five simulated dep
 ## 2. Project & Author Details
 - **Project Name:** CLOUDWISE (ABES Cloud Hackathon 2026 — Problem 2)
 - **Author:** SURYANSH RAJPOOT
-- **Roll Number:** `<YOUR_ROLL_NUMBER>` (configured via `ROLL_NUMBER` environment variable)
+- **Roll Number:** `2500320101205` (configured via `ROLL_NUMBER` environment variable)
+- **College Email:** `suryansh.25b01010610@abes.ac.in`
 - **Tagline:** *"Every workload has an optimal cloud."*
 
 ## 3. System Parameters & ABES Cloud Rate Card
