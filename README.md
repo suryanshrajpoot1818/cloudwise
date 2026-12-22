@@ -105,10 +105,10 @@ npm run build
 | `POST` | `/api/parse-workload` | Bonus D: parses plain-English text into structured workload JSON |
 
 ## 12. Live Demo URL
-`<ADD_YOUR_VERCEL_URL>` (e.g., `https://cloudwise-abes.vercel.app`)
+https://cloudwise-blond.vercel.app
 
 ## 13. Backend `/health` URL
-`<ADD_YOUR_VERCEL_URL>/health`
+https://cloudwise-blond.vercel.app/health
 
 ## 14. GitHub Repository URL
 https://github.com/suryanshrajpoot1818/cloudwise
