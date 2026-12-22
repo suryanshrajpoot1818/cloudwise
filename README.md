@@ -7,7 +7,7 @@ Cloud cost advisor and 24-hour elasticity simulator comparing five simulated dep
 
 ## 2. Project & Author Details
 - **Project Name:** CLOUDWISE (ABES Cloud Hackathon 2026 — Problem 2)
-- **Author:** `<YOUR_NAME>`
+- **Author:** SURYANSH RAJPOOT
 - **Roll Number:** `<YOUR_ROLL_NUMBER>` (configured via `ROLL_NUMBER` environment variable)
 - **Tagline:** *"Every workload has an optimal cloud."*
 
@@ -111,7 +111,7 @@ npm run build
 `<ADD_YOUR_VERCEL_URL>/health`
 
 ## 14. GitHub Repository URL
-`<ADD_YOUR_PUBLIC_GITHUB_REPO_URL>`
+https://github.com/suryanshrajpoot1818/cloudwise
 
 ## 15. AI Tools Used & Purpose
 - **AI Coding Assistant (Antigravity / Gemini):** Assisted with architecture design, TypeScript calculation engine scaffolding, UI/3D component implementation, unit test authoring, and documentation drafting. All pricing rules, formulas, and database integration logic were reviewed against the ABES Cloud Hackathon 2026 Problem 2 specification.
